@@ -1,0 +1,15 @@
+{
+  "reported_study_settings": {
+    "wsi_tokens": 500, "wsi_dim": 384, "pathways": 236, "genes": 6292,
+    "prototypes": 4, "prototype_temperature": 0.1,
+    "wsi_depth": 2, "pathway_depth": 1, "dropout_or_stochastic_depth": 0.3,
+    "learning_rate": 0.0005, "cosine_lower_bound_factor": 0.0003,
+    "weight_decay": 0.0001, "batch_size": 128, "top_k_sampling": 2,
+    "contrastive_supervision": true, "diversity_weight": 0.0,
+    "balance_weight": 0.1, "seed": 42, "view_seed": 42
+  },
+  "illustrative_reference_settings": {
+    "hidden": 256, "heads": 4, "alignment_weight": 1.0,
+    "alignment_temperature": 0.1, "demo_epochs": 2
+  }
+}
