@@ -1,4 +1,4 @@
-# PRISM — Core methodology
+# PRISM 🌈⃤
 
 A concise PyTorch reference implementation accompanying **An interpretable multimodal morphomolecular model refines progression-risk stratification in early-stage endometrioid endometrial carcinoma** (*Frontiers in Cell and Developmental Biology*, 2026).
 
